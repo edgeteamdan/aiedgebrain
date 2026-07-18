@@ -1,0 +1,11 @@
+{
+  "name": "aiedgebrain",
+  "description": "AIEdgeBrain — your second brain over MCP. Bundles the remote connector plus a skill that teaches Claude how to search meetings, memories, and documents effectively.",
+  "author": {
+    "name": "EdgeTeam",
+    "email": "dan@edgeteam.io",
+    "url": "https://agents.edgeteam.io"
+  },
+  "homepage": "https://agents.edgeteam.io/brain/connect",
+  "keywords": ["second-brain", "meetings", "transcripts", "memory", "mcp"]
+}

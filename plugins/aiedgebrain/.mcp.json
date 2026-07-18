@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aiedgebrain": {
+      "type": "http",
+      "url": "https://agents.edgeteam.io/api/v1/mcp"
+    }
+  }
+}

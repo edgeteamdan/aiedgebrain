@@ -1,0 +1,18 @@
+{
+  "name": "edgeteam",
+  "description": "AIEdgeBrain — connect your second brain (meetings, videos, documents, memories) to Claude Code. Requires a free account at agents.edgeteam.io.",
+  "owner": {
+    "name": "EdgeTeam",
+    "email": "dan@edgeteam.io",
+    "url": "https://agents.edgeteam.io"
+  },
+  "plugins": [
+    {
+      "name": "aiedgebrain",
+      "source": "./plugins/aiedgebrain",
+      "description": "AIEdgeBrain second-brain connector + retrieval skill: search your meetings, memories, videos, and documents from Claude Code. Free account required (agents.edgeteam.io/sign-up).",
+      "category": "productivity",
+      "homepage": "https://agents.edgeteam.io/brain/connect"
+    }
+  ]
+}
